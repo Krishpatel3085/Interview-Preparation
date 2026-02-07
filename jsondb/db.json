@@ -1,0 +1,36 @@
+{
+  "cities": [
+    {
+      "id": "1",
+      "name": "Rajkot"
+    },
+    {
+      "id": "2",
+      "name": "Ahmedabad"
+    },
+    {
+      "id": "3",
+      "name": "Surat"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Krish Kaila",
+      "email": "f388krish@gmail.com",
+      "city": "Ahmedabad",
+      "phone": 9898471043,
+      "salary": 20000,
+      "image": "/images/passportSize img.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Nilesh Panchal",
+      "email": "nileshpanchal4411@gmail.com",
+      "city": "Rajkot",
+      "phone": 9898471043,
+      "salary": 15000,
+      "image": "/images/passportSize img.jpg"
+    }
+  ]
+}
